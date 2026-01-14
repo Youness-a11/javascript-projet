@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BackOffice Hospitalier</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+  
+
+
+
+
+<main class="dashboard">
+    <!-- Le reste de votre dashboard -->
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="logo">
+                <h2><i class="fas fa-hospital"></i> Hôpital</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item active" data-section="dashboard">
+                    <i class="fas fa-chart-bar"></i> Tableau de bord
+                </li>
+                <li class="nav-item" data-section="patients">
+                    <i class="fas fa-user-injured"></i> Patients
+                </li>
+                <li class="nav-item" data-section="medecins">
+                    <i class="fas fa-user-md"></i> Médecins
+                </li>
+                <li class="nav-item" data-section="rendezvous">
+                    <i class="fas fa-calendar-check"></i> Rendez-vous
+                </li>
+                <li class="nav-item" data-section="prescriptions">
+                    <i class="fas fa-prescription-bottle"></i> Prescriptions
+                </li>
+                <li class="nav-item" data-section="services">
+                    <i class="fas fa-clinic-medical"></i> Services
+                </li>
+            </ul>
+            <div class="user-profile">
+                <img src="https://ui-avatars.com/api/?name=Admin+Hopital" alt="Admin">
+                <span>Administrateur</span>
+            </div>
+        </nav>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-bar">
+                <div class="breadcrumb">
+                    <span id="currentSection">Tableau de bord</span>
+                </div>
+                <div class="header-actions">
+                    <button class="btn-notification">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge">3</span>
+                    </button>
+                    <button class="btn-theme-toggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Content Sections -->
+            <div class="content-sections">
+                <!-- Dashboard Section -->
+                <section id="dashboard" class="content-section active">
+                    <h1 class="section-title">Tableau de bord général</h1>
+                    <div id="dashboardContent">
+                        <!-- Dashboard chargé dynamiquement -->
+                    </div>
+                </section>
+
+                <!-- Patients Section -->
+                <section id="patients" class="content-section">
+                    <div class="section-header">
+                        <h1 class="section-title">Gestion des Patients</h1>
+                        <div class="section-actions">
+                            <button class="btn-secondary" id="patientsDashboardBtn">
+                                <i class="fas fa-chart-bar"></i> Dashboard
+                            </button>
+                            <button class="btn-primary" id="addPatientBtn">
+                                <i class="fas fa-plus"></i> Nouveau patient
+                            </button>
+                        </div>
+                    </div>
+                    <div id="patientsContent">
+                        <!-- CRUD Patients chargé dynamiquement -->
+                    </div>
+                </section>
+
+                <!-- Médecins Section -->
+                <section id="medecins" class="content-section">
+                    <div class="section-header">
+                        <h1 class="section-title">Gestion des Médecins</h1>
+                        <div class="section-actions">
+                            <button class="btn-secondary" id="medecinsDashboardBtn">
+                                <i class="fas fa-chart-bar"></i> Dashboard
+                            </button>
+                            <button class="btn-primary" id="addMedecinBtn">
+                                <i class="fas fa-plus"></i> Nouveau médecin
+                            </button>
+                        </div>
+                    </div>
+                    <div id="medecinsContent">
+                        <!-- CRUD Médecins chargé dynamiquement -->
+                    </div>
+                </section>
+
+                <!-- Rendez-vous Section -->
+                <section id="rendezvous" class="content-section">
+                    <div class="section-header">
+                        <h1 class="section-title">Gestion des Rendez-vous</h1>
+                        <div class="section-actions">
+                            <button class="btn-secondary" id="rendezvousDashboardBtn">
+                                <i class="fas fa-chart-bar"></i> Dashboard
+                            </button>
+                            <button class="btn-primary" id="addRendezvousBtn">
+                                <i class="fas fa-plus"></i> Nouveau RDV
+                            </button>
+                        </div>
+                    </div>
+                    <div id="rendezvousContent">
+                        <!-- CRUD Rendez-vous chargé dynamiquement -->
+                    </div>
+                </section>
+
+                <!-- Prescriptions Section -->
+                <section id="prescriptions" class="content-section">
+                    <div class="section-header">
+                        <h1 class="section-title">Gestion des Prescriptions</h1>
+                        <div class="section-actions">
+                            <button class="btn-secondary" id="prescriptionsDashboardBtn">
+                                <i class="fas fa-chart-bar"></i> Dashboard
+                            </button>
+                            <button class="btn-primary" id="addPrescriptionBtn">
+                                <i class="fas fa-plus"></i> Nouvelle prescription
+                            </button>
+                        </div>
+                    </div>
+                    <div id="prescriptionsContent">
+                        <!-- CRUD Prescriptions chargé dynamiquement -->
+                    </div>
+                </section>
+
+                <!-- Services Section -->
+                <section id="services" class="content-section">
+                    <div class="section-header">
+                        <h1 class="section-title">Gestion des Services</h1>
+                        <div class="section-actions">
+                            <button class="btn-secondary" id="servicesDashboardBtn">
+                                <i class="fas fa-chart-bar"></i> Dashboard
+                            </button>
+                            <button class="btn-primary" id="addServiceBtn">
+                                <i class="fas fa-plus"></i> Nouveau service
+                            </button>
+                        </div>
+                    </div>
+                    <div id="servicesContent">
+                        <!-- CRUD Services chargé dynamiquement -->
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <!-- Modal pour les formulaires CRUD -->
+        <div id="modal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 id="modalTitle">Titre</h3>
+                    <button class="modal-close">&times;</button>
+                </div>
+                <div class="modal-body" id="modalBody">
+                    <!-- Contenu du formulaire -->
+                </div>
+                <div class="modal-footer">
+                    <button class="btn-secondary modal-cancel">Annuler</button>
+                    <button class="btn-primary modal-submit">Enregistrer</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chart.js pour les graphiques -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Nos fichiers JS -->
+    <script src="data/mockData.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/patientCRUD.js"></script>
+    <script src="js/medecinCRUD.js"></script>
+    <script src="js/rendezvousCRUD.js"></script>
+    <script src="js/prescriptionCRUD.js"></script>
+    <script src="js/serviceCRUD.js"></script>
+    <!------------------------------------------------------------------------>
+
+</body>
+</html>
